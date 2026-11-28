@@ -180,6 +180,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [tokei](https://github.com/XAMPPRocky/tokei) — Count your code, quickly.
 - [Tura](https://github.com/Tura-AI/tura) — Tura is a local, open-source coding agent for developers who are tired of vague skill claims, token-saving extensions with no evidence, and agents that change a repository before understanding it.
 - [ugdb](https://github.com/ftilde/ugdb) — An alternative TUI for gdb wrote in Rust.
+- [VidaiMock](https://github.com/vidaiUK/VidaiMock) — Mock server for LLM APIs (OpenAI, Anthropic, Gemini, Bedrock and more) with realistic streaming and tool calls, as a binary, Docker image or Rust library.
 - [xsv](https://github.com/BurntSushi/xsv) — A fast CSV command line toolkit written in Rust.
 
 ## Editor
