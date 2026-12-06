@@ -128,6 +128,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [py-spy](https://github.com/benfred/py-spy) — Sampling profiler for Python programs.
 
 ## Dev-Utilities
+- [ap](https://github.com/xgbtxy/ap) — Zero-dependency pure-Rust CLI and 37-tool MCP server (`io.github.xgbtxy/ap`) for Tree-sitter AST symbol read/edit, SQLite FTS5 log compression, headless CDP QA, and process sandboxing.
 - [bytehound](https://github.com/koute/memory-profiler) — A memory profiler for Linux.
 - [dbdiff](https://github.com/rekurt/dbdiff) — Compare PostgreSQL, MySQL/MariaDB, and SQLite schemas, generate migration SQL for review, and detect schema drift in CI.
 - [delta](https://github.com/dandavison/delta) — A syntax-highlighting pager for git, diff, and grep output.
