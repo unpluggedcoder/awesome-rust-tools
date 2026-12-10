@@ -22,6 +22,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [fd](https://github.com/sharkdp/fd) — A simple, fast and user-friendly alternative to 'find'.
 - [igrep](https://github.com/konradsz/igrep) — Interactive Grep. Runs grep (ripgrep's library) in the background, allows interactively pick its results and open selected match in text editor of choice (vim by default).
 - [MeiliSearch](https://github.com/meilisearch/MeiliSearch) — Lightning Fast, Ultra Relevant, and Typo-Tolerant Search Engine.
+- [PageVM](https://github.com/yichen11818/pagevm) — Zero-chunk, zero-vector FM-Index search engine and MCP server (~7.5 MiB binary) that compresses docs and repos to ~39–42% of raw size with microsecond exact/CJK queries, demand-paged `mmap` page tables, and lossless SHA-256 export.
 - [qdrant-es-gateway](https://github.com/dstockton/qdrant-es-gateway) — Elasticsearch-compatible application search gateway backed by the Qdrant engine.
 - [repgrep](https://github.com/acheronfail/repgrep) — An interactive replacer for ripgrep that makes it easy to find and replace across files on the command line.
 - [ripgrep](https://github.com/BurntSushi/ripgrep) — A line-oriented search tool that recursively searches your current directory for a regex pattern.
