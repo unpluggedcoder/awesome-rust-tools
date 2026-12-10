@@ -108,6 +108,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [Muxflow](https://github.com/gal064/muxflow) — A remote-first tmux IDE for coding agents, with agent notifications on desktop and phone, voice replies and multi-host SSH.
 - [navi](https://github.com/denisidoro/navi) — An interactive cheatsheet tool for the command-line and application launchers.
 - [nushell](https://github.com/nushell/nushell) — A modern shell written in Rust.
+- [PzzaCode](https://github.com/pzzaworks/pzza-code) — Tauri desktop app with a Rust backend that runs shells and coding agent CLIs in a grid of tmux-backed terminals, with git worktree tasks and remote devices over SSH.
 - [rargs](https://github.com/lotabout/rargs) – Rargs is kind of xargs + awk with pattern-matching support.
 - [rio](https://github.com/raphamorim/rio) — A hardware-accelerated GPU terminal emulator focusing to run in desktops and browsers.
 - [rust-parallel](https://github.com/aaronriekenberg/rust-parallel) — Fast command line app in rust/tokio to execute commands in parallel. Similar interface to GNU parallel or xargs.
