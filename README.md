@@ -195,6 +195,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [helix](https://github.com/helix-editor/helix) — A post-modern modal text editor.
 - [IDE TEA](https://github.com/fabiocmazzo/idetea) — A fast, quiet IDE written in pure Rust with iced, built for working side by side with coding agents.
 - [iota](https://github.com/gchp/iota) — A terminal-based text editor written in Rust.
+- [Knovum](https://github.com/madebyzan/knovum) — Local-first knowledge workspace for macOS and Windows where notes, PDFs, scans and recordings share one canvas, with on-device transcription, speaker labels and OCR, search whose hits cite the page or timestamp they came from, and a loopback MCP server for outside agents. Questions need a model you configure, so a local Ollama endpoint keeps them on the device.
 - [Koru](https://github.com/koruworks/mono) - Local-first workspace for notes, docs and files with a native Rust UI, code blocks and terminal tabs, storing notes in a local database on Windows and macOS.
 - [lapce](https://github.com/lapce/lapce) — Lightning-fast and Powerful Code Editor written in Rust.
 - [neovide](https://github.com/Kethku/neovide) — No Nonsense Neovim Client in Rust.
