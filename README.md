@@ -236,6 +236,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [screenpipe](https://github.com/screenpipe/screenpipe) — Local 24/7 screen & mic recorder that indexes OCR, accessibility, and audio transcripts for AI search and agents (works with Ollama).
 - [shadowsocks-rust](https://github.com/shadowsocks/shadowsocks-rust) — A Rust port of shadowsocks
 - [sudo.rs](https://github.com/memorysafety/sudo-rs) — A safety oriented and memory safe implementation of sudo and su written in Rust.
+- [takhrij](https://github.com/codercor/takhrij) — Offline deterministic Rust/WASM citation linter, SARIF 2.1.0 scanner, and stdio MCP server for Quran and classical Arabic hadith corpora.
 - [vaultwarden](https://github.com/dani-garcia/vaultwarden) — Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs.
 - [youtube-tui](https://github.com/Siriusmart/youtube-tui) – An aesthetically pleasing YouTube TUI written in Rust.
 - [ytermusic](https://github.com/ccgauche/ytermusic) — An in terminal youtube music client with focus on privacy, simplicity and performance.
