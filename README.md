@@ -132,6 +132,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 
 ## Dev-Utilities
 - [bytehound](https://github.com/koute/memory-profiler) — A memory profiler for Linux.
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) — Single-binary safe Rust MCP server (`cargo install mini-mcpd`) for cross-platform desktop accessibility control, signed-in Chrome automation, shell/PTY, and filesystem tools.
 - [dbdiff](https://github.com/rekurt/dbdiff) — Compare PostgreSQL, MySQL/MariaDB, and SQLite schemas, generate migration SQL for review, and detect schema drift in CI.
 - [delta](https://github.com/dandavison/delta) — A syntax-highlighting pager for git, diff, and grep output.
 - [difftastic](https://github.com/Wilfred/difftastic) — A structural diff that understands syntax 🟥🟩.
