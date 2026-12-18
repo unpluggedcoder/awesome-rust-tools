@@ -168,6 +168,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [qsv](https://github.com/dathere/qsv) — Blazing-fast Data-Wrangling toolkit.
 - [riff](https://github.com/walles/riff) – A diff filter highlighting which line parts have changed.
 - [rootstock](https://github.com/bodasooqa/rootstock) — Create projects from versioned git templates and update them by three-way merge without losing local edits; a single-binary alternative to Copier.
+- [rust-intelligence](https://github.com/alex09x/rust-intelligence) — A Rust language server that answers from an on-disk index written by rustc during cargo check, instead of holding the whole project in memory.
 - [rust_sqlite](https://github.com/joaoh82/rust_sqlite) — Simple embedded database modeled off SQLite in Rust
 - [rust_kanban](https://github.com/yashs662/rust_kanban) — A kanban board for the terminal built with ❤️ in Rust.
 - [sccache](https://github.com/mozilla/sccache) — sccache is a [ccache](https://ccache.dev/)-like compiler caching tool.
