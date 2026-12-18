@@ -224,6 +224,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [himalaya](https://github.com/soywod/himalaya) – 📫 CLI email client written in Rust.
 - [inlyne](https://github.com/Inlyne-Project/inlyne) — A GPU powered yet browserless tool to help you quickly view markdown files in the blink of an eye.
 - [kanata](https://github.com/jtroo/kanata) - Improve keyboard comfort and usability with advanced customization.
+- [kwant](https://github.com/alexsergivan/kwant) — Self-hosted team of AI bots in one Rust binary (Tokio, Axum, SQLite): bots hand work to each other with @mentions, routines run on a schedule, and risky steps wait for approval.
 - [md-tui](https://github.com/henriklovhaug/md-tui) - A TUI application for viewing markdown files.
 - [OpenTypeless](https://github.com/tover0314-w/opentypeless) — Cross-platform AI voice typing desktop app built with Tauri.
 - [see](https://github.com/guilhermeprokisch/see) - A file visualization tool for terminal, offering advanced code viewing capabilities, Markdown rendering, and more. It provides syntax highlighting, emoji support, and image rendering capabilities, offering a visually appealing way to view various file types directly in your console.
