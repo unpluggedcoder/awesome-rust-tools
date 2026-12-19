@@ -232,6 +232,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [poketex](https://github.com/ckaznable/poketex) – Simple Pokedex based on TUI(Terminal User Interface).
 - [ratatui](https://github.com/ratatui/ratatui) — A Rust crate for cooking up terminal user interfaces (TUIs).
 - [rustdesk](https://github.com/rustdesk/rustdesk) — The best open source remote desktop client software.
+- [Rustyard](https://github.com/rustyardorg/rustyard) — Open-source app store and package manager for apps written in Rust, with a desktop app and a CLI for Windows, macOS and Linux. https://rustyard.store
 - [SubnetDesk](https://github.com/zibo-chen/SubnetDesk) — LAN/VPN-only remote desktop that connects directly by IP or hostname without public rendezvous or relay services.
 - [screenpipe](https://github.com/screenpipe/screenpipe) — Local 24/7 screen & mic recorder that indexes OCR, accessibility, and audio transcripts for AI search and agents (works with Ollama).
 - [shadowsocks-rust](https://github.com/shadowsocks/shadowsocks-rust) — A Rust port of shadowsocks
