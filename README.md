@@ -171,6 +171,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [omnigraph](https://github.com/ModernRelay/omnigraph) — "Typed graph database where agents branch and merge like Git. S3-native, traversal + vector + BM25 in one runtime."
 - [pastel](https://github.com/sharkdp/pastel) — A command-line tool to generate, analyze, convert and manipulate colors.
 - [qsv](https://github.com/dathere/qsv) — Blazing-fast Data-Wrangling toolkit.
+- [rfrp](https://github.com/HuChengSheng/rfrp) — Forward a local service through a self-hosted gateway, with an optional compatibility mode for frp.
 - [riff](https://github.com/walles/riff) – A diff filter highlighting which line parts have changed.
 - [rootstock](https://github.com/bodasooqa/rootstock) — Create projects from versioned git templates and update them by three-way merge without losing local edits; a single-binary alternative to Copier.
 - [rust-intelligence](https://github.com/alex09x/rust-intelligence) — A Rust language server that answers from an on-disk index written by rustc during cargo check, instead of holding the whole project in memory.
