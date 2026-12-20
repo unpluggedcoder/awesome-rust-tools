@@ -250,5 +250,6 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [n01d-forge](https://github.com/bad-antics/n01d-forge) — Native GUI image burner with LUKS/VeraCrypt encryption support for creating secure bootable drives.
 - [n01d-machine](https://github.com/bad-antics/n01d-machine) — Secure VM manager with Tor/VPN integration, sandbox isolation, and network compartmentalization.
 - [BTC Migration Kit](https://github.com/btcmigrationkit/btc-migration-kit) - Desktop app and CLI that tell, for each unspent output of a Bitcoin wallet, whether the chain already shows its public key (BIP 362), and prepare unsigned PSBTs to move the exposed ones with the signer you already use.
+- [Nano Work Server](https://github.com/nanocurrency/nano-work-server) - Dedicated proof-of-work server for the Nano (XNO) cryptocurrency, generating the work required by Nano blocks (the network has no transaction fees and limits spam with a small proof of work per block).
 
 Thanks these authors.
