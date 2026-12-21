@@ -31,10 +31,12 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [scout](https://github.com/jhbabon/scout) — Your friendly fuzzy finder.
 - [Reflex](https://github.com/reflex-search/reflex) — Local-first, trigram-indexed full-text code search engine for large codebases. Sub-100ms queries, JSON output, and MCP server for AI agent workflows.
 - [sweep-rs](https://github.com/aslpavel/sweep-rs) — Sweep is a tool for interactive search through a list of entries. It is inspired by fzf.
+- [CrowVector](https://github.com/aaqilmohamedkt/crowvector) — HNSW vector search engine from scratch in pure Rust, zero dependencies, local-first.
 
 ## FileSystem
 
 - [diskus](https://github.com/sharkdp/diskus) — A minimal, fast alternative to 'du -sh'.
+- 
 - [broot](https://github.com/Canop/broot) — A new way to see and navigate directory trees.
 - [cloud-image-inspector](https://github.com/virtainer/cloud-image-inspector) — Read files and OS facts from qcow2 and raw cloud images (ext4, XFS, btrfs) without booting or mounting them.
 - [Cublet](https://github.com/Undertone0809/Cublet) — Open-source macOS disk space analyzer and developer cache cleaner (Rust target, Go build caches, APFS space breakdown) with a built-in local stdio MCP server.
