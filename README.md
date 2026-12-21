@@ -133,6 +133,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 
 ## Dev-Utilities
 - [bytehound](https://github.com/koute/memory-profiler) — A memory profiler for Linux.
+- [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - A Rust and Rune client for managing OpenCode sessions across Git worktrees and reviewing changes from a desktop or paired phone.
 - [computer-use-mini](https://github.com/joenayer/computer-use-mini) — Single-binary safe Rust MCP server (`cargo install mini-mcpd`) for cross-platform desktop accessibility control, signed-in Chrome automation, shell/PTY, and filesystem tools.
 - [dbdiff](https://github.com/rekurt/dbdiff) — Compare PostgreSQL, MySQL/MariaDB, and SQLite schemas, generate migration SQL for review, and detect schema drift in CI.
 - [delta](https://github.com/dandavison/delta) — A syntax-highlighting pager for git, diff, and grep output.
