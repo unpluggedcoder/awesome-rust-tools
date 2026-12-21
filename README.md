@@ -169,6 +169,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [nika](https://github.com/supernovae-st/nika) — Workflow engine for AI: .nika.yaml DAGs statically checked before execution (schema, permits, cost), tamper-evident traces after; local-first, MCP client and server.
 - [onefetch](https://github.com/o2sh/onefetch) – Command-line Git information tool.
 - [omnigraph](https://github.com/ModernRelay/omnigraph) — "Typed graph database where agents branch and merge like Git. S3-native, traversal + vector + BM25 in one runtime."
+- [oxid](https://github.com/ops0-ai/oxid) - Infrastructure as code engine that runs Terraform and OpenTofu configurations, with state in SQLite or PostgreSQL.
 - [pastel](https://github.com/sharkdp/pastel) — A command-line tool to generate, analyze, convert and manipulate colors.
 - [qsv](https://github.com/dathere/qsv) — Blazing-fast Data-Wrangling toolkit.
 - [riff](https://github.com/walles/riff) – A diff filter highlighting which line parts have changed.
