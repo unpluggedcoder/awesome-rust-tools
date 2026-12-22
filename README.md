@@ -173,6 +173,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [oxid](https://github.com/ops0-ai/oxid) - Infrastructure as code engine that runs Terraform and OpenTofu configurations, with state in SQLite or PostgreSQL.
 - [pastel](https://github.com/sharkdp/pastel) — A command-line tool to generate, analyze, convert and manipulate colors.
 - [qsv](https://github.com/dathere/qsv) — Blazing-fast Data-Wrangling toolkit.
+- [rfrp](https://github.com/HuChengSheng/rfrp) — High-performance Rust reverse proxy for NAT traversal with frp compatibility and a native mode supporting TLS 1.3 and automatic compression.
 - [riff](https://github.com/walles/riff) – A diff filter highlighting which line parts have changed.
 - [rootstock](https://github.com/bodasooqa/rootstock) — Create projects from versioned git templates and update them by three-way merge without losing local edits; a single-binary alternative to Copier.
 - [rust-intelligence](https://github.com/alex09x/rust-intelligence) — A Rust language server that answers from an on-disk index written by rustc during cargo check, instead of holding the whole project in memory.
