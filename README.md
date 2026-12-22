@@ -56,6 +56,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 ## File
 
 - [bat](https://github.com/sharkdp/bat)— A `cat(1)` clone with wings.
+- [BoltTorrent](https://github.com/Piwqust/BoltTorrent) — Desktop BitTorrent client for Windows and macOS with an engine based on rqbit, a GPUI window and a qBittorrent-compatible Web API.
 - [csvlens](https://github.com/YS-L/csvlens) — Command line csv viewer.
 - [Glim](https://github.com/NeoPanic/Glim) — macOS file viewer built with Rust and GPUI Kit for Markdown, PDFs, images, JSON, CSV and source code in one workspace.
 - [hck](https://github.com/sstadick/hck) — A sharp cut(1) clone.
