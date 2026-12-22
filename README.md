@@ -222,6 +222,8 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 
 ## Others
 
+- [xh](https://github.com/ducaale/xh) — Friendly and fast tool for sending HTTP requests.
+
 - [404ME](https://github.com/DamienDrash/404me) - Local CLI and desktop app (alpha) that drafts GDPR objection and erasure requests to data brokers and people-search sites and tracks their deadlines; includes a local MCP server.
 - [bartib](https://github.com/nikolassv/bartib) - A simple timetracker for the command line.
 - [coreutils](https://github.com/uutils/coreutils) – Cross-platform Rust rewrite of the GNU coreutils.
