@@ -134,6 +134,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [py-spy](https://github.com/benfred/py-spy) — Sampling profiler for Python programs.
 
 ## Dev-Utilities
+- [Byheart](https://github.com/pzzaworks/byheart) — Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages.
 - [bytehound](https://github.com/koute/memory-profiler) — A memory profiler for Linux.
 - [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - A Rust and Rune client for managing OpenCode sessions across Git worktrees and reviewing changes from a desktop or paired phone.
 - [computer-use-mini](https://github.com/joenayer/computer-use-mini) — Single-binary safe Rust MCP server (`cargo install mini-mcpd`) for cross-platform desktop accessibility control, signed-in Chrome automation, shell/PTY, and filesystem tools.
@@ -195,8 +196,10 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [tlrc](https://github.com/tldr-pages/tlrc) — A tldr client written in Rust.
 - [tinty](https://github.com/tinted-theming/tinty) — A base16 and base24 color scheme manager.
 - [tokei](https://github.com/XAMPPRocky/tokei) — Count your code, quickly.
+- [Trodden](https://github.com/pzzaworks/trodden) — Reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones.
 - [Tura](https://github.com/Tura-AI/tura) — Tura is a local, open-source coding agent for developers who are tired of vague skill claims, token-saving extensions with no evidence, and agents that change a repository before understanding it.
 - [ugdb](https://github.com/ftilde/ugdb) — An alternative TUI for gdb wrote in Rust.
+- [Unsaid](https://github.com/pzzaworks/unsaid) — Gives one prompt to several coding agents, or to one agent several times, and lists the decisions the prompt left open.
 - [VidaiMock](https://github.com/vidaiUK/VidaiMock) — Mock server for LLM APIs (OpenAI, Anthropic, Gemini, Bedrock and more) with realistic streaming and tool calls, as a binary, Docker image or Rust library.
 - [xsv](https://github.com/BurntSushi/xsv) — A fast CSV command line toolkit written in Rust.
 - [ZeroLog Pipeline Converter](https://github.com/ZerologCH/pipeline-converter) — Local-first Rust/WebAssembly CLI (`zl-pipeline-convert`) and browser tool (MIT) that converts CI/CD pipelines across 12 platforms with Execution DAG/Mermaid export, supply-chain pin auditing, and SARIF 2.1.0 security diagnostics.
