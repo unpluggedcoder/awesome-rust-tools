@@ -44,6 +44,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [dutree](https://github.com/nachoparker/dutree) — A tool to analyze file system usage written in Rust.
 - [eza](https://github.com/eza-community/eza) — A modern alternative to ls.
 - [felix](https://github.com/kyoheiu/felix) – tui file manager with vim-like key mapping.
+- [File Labs](https://github.com/limburatorul/file-labs) — Dual-pane file manager for Windows 11 with tabs, Quick View and a copy engine that asks about every conflict once. https://protagonistlabs.app/filelabs/
 - [fselect](https://github.com/jhspetersson/fselect) — Find files with SQL-like queries.
 - [httm](https://github.com/kimono-koans/httm) – Interactive, file-level Time Machine-like tool for ZFS/btrfs/nilfs2 (and even Time Machine and Restic backups!).
 - [lscolors](https://github.com/sharkdp/lscolors) – A Rust library and tool to colorize paths using LS_COLORS.
