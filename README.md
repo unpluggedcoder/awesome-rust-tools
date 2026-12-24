@@ -258,5 +258,6 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [n01d-forge](https://github.com/bad-antics/n01d-forge) — Native GUI image burner with LUKS/VeraCrypt encryption support for creating secure bootable drives.
 - [n01d-machine](https://github.com/bad-antics/n01d-machine) — Secure VM manager with Tor/VPN integration, sandbox isolation, and network compartmentalization.
 - [BTC Migration Kit](https://github.com/btcmigrationkit/btc-migration-kit) - Desktop app and CLI that tell, for each unspent output of a Bitcoin wallet, whether the chain already shows its public key (BIP 362), and prepare unsigned PSBTs to move the exposed ones with the signer you already use.
+- [ward](https://github.com/whereisdw/ward) - CLI that reads local Claude Code and Codex session logs and counts secret file access, exposed keys, destructive commands, and network calls. Read-only, with keys masked in the output.
 
 Thanks these authors.
