@@ -168,6 +168,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [jless](https://github.com/PaulJuliusMartinez/jless) — jless is a command-line JSON viewer designed for reading, exploring, and searching through JSON data.
 - [lurk](https://github.com/JakWai01/lurk) — A pretty (simple) alternative to strace.
 - [mask](https://github.com/jacobdeichert/mask) — 🎭 A CLI task runner defined by a simple markdown file.
+- [mcp-nap](https://github.com/ashuwhy/mcp-nap) - Keeps stdio MCP servers stopped until Claude Code, Cursor or VS Code calls one of their tools.
 - [mise](https://github.com/jdx/mise) –  dev tools, env vars, task runner.
 - [mitts](https://github.com/alex09x/mitts) — A Rust-first build system that reads Cargo.toml and Cargo.lock and shares compiled artifacts across projects and worktrees through a content-addressed cache.
 - [nika](https://github.com/supernovae-st/nika) — Workflow engine for AI: .nika.yaml DAGs statically checked before execution (schema, permits, cost), tamper-evident traces after; local-first, MCP client and server.
