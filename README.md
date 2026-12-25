@@ -189,6 +189,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [sqleibniz](https://github.com/xNaCly/sqleibniz) – LSP and analysis cli for sql. Check for valid syntax, semantics and perform dynamic analysis.
 - [steel](https://github.com/mattwparas/steel) — An embedded scheme interpreter in Rust.
 - [StyLua](https://github.com/JohnnyMorganz/StyLua) — An opinionated Lua code formatter.
+- [Superaligned](https://github.com/superaligned-to/superaligned) — Self-hosted memory server and CLI that AI coding tools like Claude Code, Codex and Cursor share over MCP.
 - [supercov](https://github.com/supercorp-ai/supercov) — Line, branch and MC/DC coverage per test on stable Rust, by wrapping `cargo test` or `cargo nextest run`.
 - [Synaps](https://github.com/HaseebKhalid1507/SynapsCLI) — Terminal AI agent runtime with parallel subagents, MCP, and plugins.
 - [tealdeer](https://github.com/dbrgn/tealdeer) — A very fast implementation of tldr in Rust.
