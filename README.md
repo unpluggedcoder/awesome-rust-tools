@@ -242,7 +242,8 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [Rustyard](https://github.com/rustyardorg/rustyard) — Open-source app store and package manager for apps written in Rust, with a desktop app and a CLI for Windows, macOS and Linux. https://rustyard.store
 - [SubnetDesk](https://github.com/zibo-chen/SubnetDesk) — LAN/VPN-only remote desktop that connects directly by IP or hostname without public rendezvous or relay services.
 - [screenpipe](https://github.com/screenpipe/screenpipe) — Local 24/7 screen & mic recorder that indexes OCR, accessibility, and audio transcripts for AI search and agents (works with Ollama).
-- [shadowsocks-rust](https://github.com/shadowsocks/shadowsocks-rust) — A Rust port of shadowsocks
+- [Separately](https://github.com/smresponsibilities/separately) — Run the same desktop app twice with separate logins and taskbar icons via recipe-driven profiles (Rust CLI; recipes currently untested, Microsoft Teams unsupported).
+-  [shadowsocks-rust](https://github.com/shadowsocks/shadowsocks-rust) — A Rust port of shadowsocks
 - [sudo.rs](https://github.com/memorysafety/sudo-rs) — A safety oriented and memory safe implementation of sudo and su written in Rust.
 - [takhrij](https://github.com/codercor/takhrij) — Offline deterministic Rust/WASM citation linter, SARIF 2.1.0 scanner, and stdio MCP server for Quran and classical Arabic hadith corpora.
 - [vaultwarden](https://github.com/dani-garcia/vaultwarden) — Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs.
