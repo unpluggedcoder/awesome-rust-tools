@@ -46,6 +46,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [felix](https://github.com/kyoheiu/felix) – tui file manager with vim-like key mapping.
 - [fselect](https://github.com/jhspetersson/fselect) — Find files with SQL-like queries.
 - [httm](https://github.com/kimono-koans/httm) – Interactive, file-level Time Machine-like tool for ZFS/btrfs/nilfs2 (and even Time Machine and Restic backups!).
+- [Kumquat turbo](https://github.com/iandifilippo/Kumquat/tree/main/turbo) — Find files by name, see what takes up the most space and find identical files, in parallel and without an index. Read-only.
 - [lscolors](https://github.com/sharkdp/lscolors) – A Rust library and tool to colorize paths using LS_COLORS.
 - [lsd](https://github.com/Peltoche/lsd) — The next gen ls command.
 - [rip](https://github.com/nivekuil/rip) — A safe and ergonomic alternative to rm.
