@@ -258,5 +258,6 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [n01d-forge](https://github.com/bad-antics/n01d-forge) — Native GUI image burner with LUKS/VeraCrypt encryption support for creating secure bootable drives.
 - [n01d-machine](https://github.com/bad-antics/n01d-machine) — Secure VM manager with Tor/VPN integration, sandbox isolation, and network compartmentalization.
 - [BTC Migration Kit](https://github.com/btcmigrationkit/btc-migration-kit) - Desktop app and CLI that tell, for each unspent output of a Bitcoin wallet, whether the chain already shows its public key (BIP 362), and prepare unsigned PSBTs to move the exposed ones with the signer you already use.
+- [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - Zero-dependency Rust neuro-symbolic safety-envelope constraint verifier (288.9 ns/op, 3.46M checks/s) with QUBO solver, C-ABI FFI, and ROS 2 wrapper for real-time robotics control loops.
 
 Thanks these authors.
