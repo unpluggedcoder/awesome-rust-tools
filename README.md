@@ -250,6 +250,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [ytermusic](https://github.com/ccgauche/ytermusic) — An in terminal youtube music client with focus on privacy, simplicity and performance.
 - [zola](https://github.com/getzola/zola) — A fast static site generator in a single binary with everything built-in. https://www.getzola.org
 - [zerobrew](https://github.com/lucasgelfond/zerobrew) – A drop-in, 5-20x faster, experimental Homebrew alternative.
+- [barrette](https://github.com/Leeevai/barrette) — A notch for macOS, Windows and Linux with now playing, clipboard history, a file shelf and system stats, drawn by its own CPU renderer instead of a web view.
 
 ## Security
 
