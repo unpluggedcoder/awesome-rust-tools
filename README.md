@@ -145,6 +145,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [dtool](https://github.com/guoxbin/dtool) — A command-line tool collection to assist development.
 - [DurableStore](https://github.com/nazeeh111/DurableStore) - Zero-dependency Rust embedded byte store and JSON CLI with atomic batches, checksummed crash recovery, and read-only pre-recovery `peek`.
 - [edky](https://github.com/artob/edky) - A command-line utility to convert Ed25519 public keys between various encoding formats (Base58, Base64, IPFS, iroh, libp2p, OpenSSH, etc).
+- [Elpis](https://github.com/MasihMoafi/Elpis) — A Linux coding agent with a Rust terminal interface. Assign each worker a set of writable folders or give a reviewer read-only access.
 - [eva](https://github.com/nerdypepper/eva) – A calculator REPL, similar to bc(1).
 - [fnm](https://github.com/Schniz/fnm) — 🚀 Fast and simple Node.js version manager, built in Rust.
 - [forge](https://github.com/antinomyhq/forge) — A terminal-based AI pair programmer for software development, providing intelligent code assistance and collaboration features.
