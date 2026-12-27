@@ -246,6 +246,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [sudo.rs](https://github.com/memorysafety/sudo-rs) — A safety oriented and memory safe implementation of sudo and su written in Rust.
 - [takhrij](https://github.com/codercor/takhrij) — Offline deterministic Rust/WASM citation linter, SARIF 2.1.0 scanner, and stdio MCP server for Quran and classical Arabic hadith corpora.
 - [vaultwarden](https://github.com/dani-garcia/vaultwarden) — Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs.
+- [WinAppMigrator](https://github.com/RandyNorthrup/WinAppMigrator) — Turns an installed Windows app into one installer for another PC, even from a pulled drive, a disk image or an old Windows 7 PC on the network.
 - [youtube-tui](https://github.com/Siriusmart/youtube-tui) – An aesthetically pleasing YouTube TUI written in Rust.
 - [ytermusic](https://github.com/ccgauche/ytermusic) — An in terminal youtube music client with focus on privacy, simplicity and performance.
 - [zola](https://github.com/getzola/zola) — A fast static site generator in a single binary with everything built-in. https://www.getzola.org
