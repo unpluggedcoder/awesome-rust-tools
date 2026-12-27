@@ -198,6 +198,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [Tura](https://github.com/Tura-AI/tura) — Tura is a local, open-source coding agent for developers who are tired of vague skill claims, token-saving extensions with no evidence, and agents that change a repository before understanding it.
 - [ugdb](https://github.com/ftilde/ugdb) — An alternative TUI for gdb wrote in Rust.
 - [VidaiMock](https://github.com/vidaiUK/VidaiMock) — Mock server for LLM APIs (OpenAI, Anthropic, Gemini, Bedrock and more) with realistic streaming and tool calls, as a binary, Docker image or Rust library.
+- [vx](https://github.com/vx-org/vx) - Cross-platform universal dev-tool and runtime manager (MIT) written in Rust, supporting transparent version management and zero-setup command execution across ecosystems.
 - [xsv](https://github.com/BurntSushi/xsv) — A fast CSV command line toolkit written in Rust.
 - [ZeroLog Pipeline Converter](https://github.com/ZerologCH/pipeline-converter) — Local-first Rust/WebAssembly CLI (`zl-pipeline-convert`) and browser tool (MIT) that converts CI/CD pipelines across 12 platforms with Execution DAG/Mermaid export, supply-chain pin auditing, and SARIF 2.1.0 security diagnostics.
 
