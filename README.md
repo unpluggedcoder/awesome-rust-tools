@@ -243,6 +243,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [SubnetDesk](https://github.com/zibo-chen/SubnetDesk) — LAN/VPN-only remote desktop that connects directly by IP or hostname without public rendezvous or relay services.
 - [screenpipe](https://github.com/screenpipe/screenpipe) — Local 24/7 screen & mic recorder that indexes OCR, accessibility, and audio transcripts for AI search and agents (works with Ollama).
 - [shadowsocks-rust](https://github.com/shadowsocks/shadowsocks-rust) — A Rust port of shadowsocks
+- [smart-t9](https://github.com/Ares123134/smart-t9) — Lightweight Windows tray utility (~12 MB RAM, zero logging) that learns per-key mechanical switch chatter thresholds and fixes RU/EN typos offline.
 - [sudo.rs](https://github.com/memorysafety/sudo-rs) — A safety oriented and memory safe implementation of sudo and su written in Rust.
 - [takhrij](https://github.com/codercor/takhrij) — Offline deterministic Rust/WASM citation linter, SARIF 2.1.0 scanner, and stdio MCP server for Quran and classical Arabic hadith corpora.
 - [vaultwarden](https://github.com/dani-garcia/vaultwarden) — Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs.
