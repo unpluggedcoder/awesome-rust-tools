@@ -134,6 +134,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [py-spy](https://github.com/benfred/py-spy) — Sampling profiler for Python programs.
 
 ## Dev-Utilities
+- [Alook](https://github.com/alookai/alook) - Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents, built with a Rust/Tauri desktop client and local agent daemon.
 - [bytehound](https://github.com/koute/memory-profiler) — A memory profiler for Linux.
 - [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - A Rust and Rune client for managing OpenCode sessions across Git worktrees and reviewing changes from a desktop or paired phone.
 - [computer-use-mini](https://github.com/joenayer/computer-use-mini) — Single-binary safe Rust MCP server (`cargo install mini-mcpd`) for cross-platform desktop accessibility control, signed-in Chrome automation, shell/PTY, and filesystem tools.
