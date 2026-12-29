@@ -138,6 +138,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - A Rust and Rune client for managing OpenCode sessions across Git worktrees and reviewing changes from a desktop or paired phone.
 - [computer-use-mini](https://github.com/joenayer/computer-use-mini) — Single-binary safe Rust MCP server (`cargo install mini-mcpd`) for cross-platform desktop accessibility control, signed-in Chrome automation, shell/PTY, and filesystem tools.
 - [dbdiff](https://github.com/rekurt/dbdiff) — Compare PostgreSQL, MySQL/MariaDB, and SQLite schemas, generate migration SQL for review, and detect schema drift in CI.
+- [deckc](https://github.com/longint2/deckc) — 2.3 MB pure Rust headless PPTX compiler that builds editable PowerPoint decks from declarative YAML with deterministic layout linting (`deckc check --json`) and visual QA grids.
 - [delta](https://github.com/dandavison/delta) — A syntax-highlighting pager for git, diff, and grep output.
 - [difftastic](https://github.com/Wilfred/difftastic) — A structural diff that understands syntax 🟥🟩.
 - [dnspeep](https://github.com/jvns/dnspeep) – spy on the DNS queries your computer is making.
