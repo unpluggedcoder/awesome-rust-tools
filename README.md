@@ -150,6 +150,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [forge](https://github.com/antinomyhq/forge) — A terminal-based AI pair programmer for software development, providing intelligent code assistance and collaboration features.
 - [Forge](https://github.com/NorviaLabs/forge) — Go from idea to verified code without leaving the terminal: an open-source AI coding agent unifying a code editor, shell, and durable session journal in one keyboard-driven TUI.
 - [Forgetless](https://github.com/pzzaworks/forgetless) — Context management for LLMs: packs documents and chat history into a token budget with deduplication, local embeddings and optional local model scoring; crate and HTTP server.
+- [maraca](https://github.com/apenugon/maraca) — Zero-Bazel Rust package manager, formal proof verifier, and 16-tool MCP server for Rattle + AnTT (backed by 3,500+ verified packages on maraca.dev).
 - [octomind](https://github.com/muvon/octomind) — Session-based AI development assistant with MCP support, 7 LLM providers, and extensible architecture.
 - [fw](https://github.com/brocode/fw) — Workspace productivity booster.
 - [git-absorb](https://github.com/tummychow/git-absorb) — git commit --fixup, but automatic.
@@ -200,7 +201,6 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [VidaiMock](https://github.com/vidaiUK/VidaiMock) — Mock server for LLM APIs (OpenAI, Anthropic, Gemini, Bedrock and more) with realistic streaming and tool calls, as a binary, Docker image or Rust library.
 - [xsv](https://github.com/BurntSushi/xsv) — A fast CSV command line toolkit written in Rust.
 - [ZeroLog Pipeline Converter](https://github.com/ZerologCH/pipeline-converter) — Local-first Rust/WebAssembly CLI (`zl-pipeline-convert`) and browser tool (MIT) that converts CI/CD pipelines across 12 platforms with Execution DAG/Mermaid export, supply-chain pin auditing, and SARIF 2.1.0 security diagnostics.
-
 ## Editor
 
 - [amp](https://github.com/jmacdonald/amp) — A text editor for your terminal.
