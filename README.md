@@ -224,7 +224,9 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 
 - [404ME](https://github.com/DamienDrash/404me) - Local CLI and desktop app (alpha) that drafts GDPR objection and erasure requests to data brokers and people-search sites and tracks their deadlines; includes a local MCP server.
 - [bartib](https://github.com/nikolassv/bartib) - A simple timetracker for the command line.
+- [coinpaprika-cli](https://github.com/coinpaprika/coinpaprika-cli) - Crypto market data in the terminal: prices, exchanges and OHLCV for 12,000+ coins, no API key needed to start.
 - [coreutils](https://github.com/uutils/coreutils) – Cross-platform Rust rewrite of the GNU coreutils.
+- [dexpaprika-cli](https://github.com/coinpaprika/dexpaprika-cli) - DEX data in the terminal: pools, tokens, OHLCV and live price streams on 30+ chains, no API key needed to start.
 - [faro](https://github.com/harababurel/faro) — A Signal client for the terminal, built for tmux and SSH, with a command palette, themes and inline images.
 - [fend](https://github.com/printfn/fend) — Arbitrary-precision unit-aware calculator.
 - [gittype](https://github.com/unhappychoice/gittype) - A code-typing game that turns your source code into typing challenges.
