@@ -216,7 +216,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [qnote](https://github.com/Omibranch/qnote) — Minimal frameless notepad for Linux with Markdown preview, PDF export via Typst, OCR via Tesseract, and version history. Built with Tauri 2.
 - [Rivet Edit](https://github.com/rivetsoft/apps/tree/main/apps/rivet-edit) — A lightweight code editor for Linux written in Rust with egui, with tree-sitter highlighting and color themes.
 - [rnote](https://github.com/flxzt/rnote) — Sketch and take handwritten notes.
-- [SOCode](https://github.com/socodehq/socode) — A native macOS IDE built with GPUI for working with coding agents such as Claude Code and Codex, with a debugger, database client and browser the agents can use too.
+- [SOCode](https://github.com/socodehq/socode) — A native IDE built with GPUI for working with coding agents such as Claude Code and Codex, with a debugger, database client and browser the agents can use too.
 - [TUI-Journal](https://github.com/AmmarAbouZor/tui-journal) — Your journal app if you live in a terminal.
 - [xi-editor](https://github.com/xi-editor/xi-editor) — A modern editor with a backend written in Rust.
 - [zed](https://github.com/zed-industries/zed) — Code at the speed of thought.
