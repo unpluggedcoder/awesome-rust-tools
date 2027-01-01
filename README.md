@@ -227,6 +227,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [coreutils](https://github.com/uutils/coreutils) – Cross-platform Rust rewrite of the GNU coreutils.
 - [faro](https://github.com/harababurel/faro) — A Signal client for the terminal, built for tmux and SSH, with a command palette, themes and inline images.
 - [fend](https://github.com/printfn/fend) — Arbitrary-precision unit-aware calculator.
+- [fire](https://github.com/svviitzerland/fire) — A self-hosted take on AWS Lambda. Runs functions, projects and Docker images on your own server, each in its own Firecracker microVM that starts for a visitor and sleeps when nobody is there.
 - [gittype](https://github.com/unhappychoice/gittype) - A code-typing game that turns your source code into typing challenges.
 - [himalaya](https://github.com/soywod/himalaya) – 📫 CLI email client written in Rust.
 - [inlyne](https://github.com/Inlyne-Project/inlyne) — A GPU powered yet browserless tool to help you quickly view markdown files in the blink of an eye.
