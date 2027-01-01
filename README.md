@@ -175,6 +175,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [omnigraph](https://github.com/ModernRelay/omnigraph) — "Typed graph database where agents branch and merge like Git. S3-native, traversal + vector + BM25 in one runtime."
 - [oxid](https://github.com/ops0-ai/oxid) - Infrastructure as code engine that runs Terraform and OpenTofu configurations, with state in SQLite or PostgreSQL.
 - [pastel](https://github.com/sharkdp/pastel) — A command-line tool to generate, analyze, convert and manipulate colors.
+- [pgwhy](https://github.com/Nebu0528/pgwhy) — Explains why a Postgres query is slow, and times it against a rewrite or a trial index.
 - [qsv](https://github.com/dathere/qsv) — Blazing-fast Data-Wrangling toolkit.
 - [rfrp](https://github.com/HuChengSheng/rfrp) — High-performance Rust reverse proxy for NAT traversal with frp compatibility and a native mode supporting TLS 1.3 and automatic compression.
 - [riff](https://github.com/walles/riff) – A diff filter highlighting which line parts have changed.
