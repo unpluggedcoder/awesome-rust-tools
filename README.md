@@ -170,6 +170,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [mask](https://github.com/jacobdeichert/mask) — 🎭 A CLI task runner defined by a simple markdown file.
 - [mise](https://github.com/jdx/mise) –  dev tools, env vars, task runner.
 - [mitts](https://github.com/alex09x/mitts) — A Rust-first build system that reads Cargo.toml and Cargo.lock and shares compiled artifacts across projects and worktrees through a content-addressed cache.
+- [MyAgents](https://github.com/hAcKlyc/MyAgents) — Local-first Tauri 2 and Rust desktop AI agent workbench for macOS and Windows (Apache-2.0, Homebrew and WinGet) supporting multi-harness context handoff (Claude Code, Codex, DeepSeek Harness, Antigravity CLI), local script-gated tasks (Command Detector), MCP tools, and chat-isolated Team AI worker agents. [https://myagents.io](https://myagents.io)
 - [nika](https://github.com/supernovae-st/nika) — Workflow engine for AI: .nika.yaml DAGs statically checked before execution (schema, permits, cost), tamper-evident traces after; local-first, MCP client and server.
 - [onefetch](https://github.com/o2sh/onefetch) – Command-line Git information tool.
 - [omnigraph](https://github.com/ModernRelay/omnigraph) — "Typed graph database where agents branch and merge like Git. S3-native, traversal + vector + BM25 in one runtime."
