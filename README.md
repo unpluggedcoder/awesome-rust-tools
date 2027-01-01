@@ -68,6 +68,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [Lighter](https://github.com/416rehman/Lighter) — Offline desktop, OS right-click menu, CLI, and self-hosted web UI file compressor and converter across 136 formats with sandboxed worker processes.
 - [Oculante](https://github.com/woelper/oculante) — A fast and simple image viewer / editor for many operating systems. 
 - [ouch](https://github.com/ouch-org/ouch) — Painless compression and decompression in the terminal.
+- [PlutarchPages](https://github.com/yungSNAT/PlutarchPages) — Offline PDF reader, editor, OCR and redaction toolkit (desktop, CLI, web and opt-in MCP) with a redaction audit for text left behind.
 - [runiq](https://github.com/whitfin/runiq) — An efficient way to filter duplicate lines from input, à la uniq.
 - [ruplacer](https://github.com/your-tools/ruplacer) — Find and replace text in source files.
 - [TelescopeView](https://github.com/bani4kaskashka/TelescopeView) — The fastest gallery viewer: pictures, videos, comics, manga and webtoons, preloaded so flipping never flickers.
@@ -134,6 +135,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [py-spy](https://github.com/benfred/py-spy) — Sampling profiler for Python programs.
 
 ## Dev-Utilities
+- [BigSister](https://github.com/yungSNAT/BigSister) — Offline token spend, cache bust and transcript forensics CLI for AI coding agents.
 - [bytehound](https://github.com/koute/memory-profiler) — A memory profiler for Linux.
 - [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - A Rust and Rune client for managing OpenCode sessions across Git worktrees and reviewing changes from a desktop or paired phone.
 - [computer-use-mini](https://github.com/joenayer/computer-use-mini) — Single-binary safe Rust MCP server (`cargo install mini-mcpd`) for cross-platform desktop accessibility control, signed-in Chrome automation, shell/PTY, and filesystem tools.
@@ -166,6 +168,8 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 - [jaq](https://github.com/01mf02/jaq) — A jq clone focussed on correctness, speed, and simplicity.
 - [jj](https://github.com/martinvonz/jj) — A Git-compatible VCS that is both simple and powerful.
 - [jless](https://github.com/PaulJuliusMartinez/jless) — jless is a command-line JSON viewer designed for reading, exploring, and searching through JSON data.
+- [Laconic](https://github.com/yungSNAT/Laconic) — Australian English prose linter (`laconic-check`), MCP server, WebAssembly browser checker and agent writing skill that flags dropped or altered facts.
+- [local-clone-backup](https://github.com/yungSNAT/local-clone-backup) — Backs up local clones and worktrees of GitHub repositories as Git bundles, restoring and checking each bundle before keeping it.
 - [lurk](https://github.com/JakWai01/lurk) — A pretty (simple) alternative to strace.
 - [mask](https://github.com/jacobdeichert/mask) — 🎭 A CLI task runner defined by a simple markdown file.
 - [mise](https://github.com/jdx/mise) –  dev tools, env vars, task runner.
@@ -223,8 +227,10 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 ## Others
 
 - [404ME](https://github.com/DamienDrash/404me) - Local CLI and desktop app (alpha) that drafts GDPR objection and erasure requests to data brokers and people-search sites and tracks their deadlines; includes a local MCP server.
+- [ApollinaireASCII](https://github.com/yungSNAT/ApollinaireASCII) — ASCII art generator turning images, video, text and Mermaid diagrams into printable ASCII characters, with CLI, library, MCP server and browser editor.
 - [bartib](https://github.com/nikolassv/bartib) - A simple timetracker for the command line.
 - [coreutils](https://github.com/uutils/coreutils) – Cross-platform Rust rewrite of the GNU coreutils.
+- [DiogenesLamp](https://github.com/yungSNAT/DiogenesLamp) — CLI and local web viewer that scrapes and indexes Yupoo seller catalogues onto one searchable page.
 - [faro](https://github.com/harababurel/faro) — A Signal client for the terminal, built for tmux and SSH, with a command palette, themes and inline images.
 - [fend](https://github.com/printfn/fend) — Arbitrary-precision unit-aware calculator.
 - [gittype](https://github.com/unhappychoice/gittype) - A code-typing game that turns your source code into typing challenges.
@@ -254,6 +260,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 ## Security
 
 - [fnprint](https://github.com/1rhino2/fnprint) - Behavioral function fingerprinting; names functions in stripped ELF binaries and patch-diffs vuln vs patched builds by microexecution.
+- [HadesHelm](https://github.com/yungSNAT/HadesHelm) — Offline CLI preparing Australian Privacy Act 1988 access, correction and deletion requests for data brokers, recruiters and businesses.
 
 - [n01d-forge](https://github.com/bad-antics/n01d-forge) — Native GUI image burner with LUKS/VeraCrypt encryption support for creating secure bootable drives.
 - [n01d-machine](https://github.com/bad-antics/n01d-machine) — Secure VM manager with Tor/VPN integration, sandbox isolation, and network compartmentalization.
