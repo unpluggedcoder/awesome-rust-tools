@@ -19,10 +19,12 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 
 ## Search
 
+- [aasb-corpus](https://github.com/ryanduguid/aasb-corpus) — Offline Rust CLI and local stdio MCP server for searching Australian Accounting Standards (AASB) PDFs via SQLite FTS5 with source hashes.
 - [fd](https://github.com/sharkdp/fd) — A simple, fast and user-friendly alternative to 'find'.
 - [igrep](https://github.com/konradsz/igrep) — Interactive Grep. Runs grep (ripgrep's library) in the background, allows interactively pick its results and open selected match in text editor of choice (vim by default).
 - [MeiliSearch](https://github.com/meilisearch/MeiliSearch) — Lightning Fast, Ultra Relevant, and Typo-Tolerant Search Engine.
 - [PageVM](https://github.com/yichen11818/pagevm) — Zero-chunk, zero-vector FM-Index search engine and MCP server (~7.5 MiB binary) that compresses docs and repos to ~39–42% of raw size with microsecond exact/CJK queries, demand-paged `mmap` page tables, and lossless SHA-256 export.
+- [PaulGoodman](https://github.com/ryanduguid/PaulGoodman) — Builds and searches a local corpus of Commonwealth tax legislation from Australia's Federal Register of Legislation, with citation checks.
 - [qdrant-es-gateway](https://github.com/dstockton/qdrant-es-gateway) — Elasticsearch-compatible application search gateway backed by the Qdrant engine.
 - [repgrep](https://github.com/acheronfail/repgrep) — An interactive replacer for ripgrep that makes it easy to find and replace across files on the command line.
 - [ripgrep](https://github.com/BurntSushi/ripgrep) — A line-oriented search tool that recursively searches your current directory for a regex pattern.
@@ -223,8 +225,10 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 ## Others
 
 - [404ME](https://github.com/DamienDrash/404me) - Local CLI and desktop app (alpha) that drafts GDPR objection and erasure requests to data brokers and people-search sites and tracks their deadlines; includes a local MCP server.
+- [Australian Accounting](https://github.com/ryanduguid/australian-accounting) — Local Rust calculation engines and stdio MCP server (`aus-accounting-mcp`) for Australian tax, BAS, GST, Division 7A, payroll and Payday Super.
 - [bartib](https://github.com/nikolassv/bartib) - A simple timetracker for the command line.
 - [coreutils](https://github.com/uutils/coreutils) – Cross-platform Rust rewrite of the GNU coreutils.
+- [DrDebits](https://github.com/ryanduguid/DrDebits) — Offline draft checker (`drdebits_build`) and guardrail guide for AI-assisted Australian tax, BAS and accounting work.
 - [faro](https://github.com/harababurel/faro) — A Signal client for the terminal, built for tmux and SSH, with a command palette, themes and inline images.
 - [fend](https://github.com/printfn/fend) — Arbitrary-precision unit-aware calculator.
 - [gittype](https://github.com/unhappychoice/gittype) - A code-typing game that turns your source code into typing challenges.
