@@ -224,6 +224,7 @@ Harness the power of Rust. Those fast productivity tools based on Rust.
 
 - [404ME](https://github.com/DamienDrash/404me) - Local CLI and desktop app (alpha) that drafts GDPR objection and erasure requests to data brokers and people-search sites and tracks their deadlines; includes a local MCP server.
 - [bartib](https://github.com/nikolassv/bartib) - A simple timetracker for the command line.
+- [Clickless](https://github.com/smresponsibilities/clickless) - Move and click the Windows pointer from the keyboard with a two-letter screen grid or Vim-style motion keys.
 - [coreutils](https://github.com/uutils/coreutils) – Cross-platform Rust rewrite of the GNU coreutils.
 - [faro](https://github.com/harababurel/faro) — A Signal client for the terminal, built for tmux and SSH, with a command palette, themes and inline images.
 - [fend](https://github.com/printfn/fend) — Arbitrary-precision unit-aware calculator.
